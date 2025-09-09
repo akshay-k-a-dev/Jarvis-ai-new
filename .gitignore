@@ -1,0 +1,14 @@
+node_modules/
+.env
+*.log
+dist/
+build/
+workspace/
+temp/
+*.tmp
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+audio_recordings/
